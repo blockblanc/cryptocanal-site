@@ -1,9 +1,9 @@
 /* cryptocanal.org — one stylesheet. Tokens match social/brand.md:
    cream page, navy tiles, 12px corners, 8px gaps, Rany uppercase with tight tracking, peach highlight. */
-@font-face { font-family: "Rany"; src: url("/cryptocanal-site/assets/tCnrIe5xf3L6pfgb12fPHBx9sWs.woff2") format("woff2"); font-weight: 300; font-display: swap; }
-@font-face { font-family: "Rany"; src: url("/cryptocanal-site/assets/jVaVKl4jZvdOIkiVYKScXcks.woff2") format("woff2"); font-weight: 400; font-display: swap; }
-@font-face { font-family: "Rany"; src: url("/cryptocanal-site/assets/j3LDZdy3koL3se4cYwpdmC9xL7I.woff2") format("woff2"); font-weight: 500; font-display: swap; }
-@font-face { font-family: "Rany"; src: url("/cryptocanal-site/assets/BkYYBnT4TabJbUEeLaIKgEWKAOo.woff2") format("woff2"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "Rany"; src: url("/assets/tCnrIe5xf3L6pfgb12fPHBx9sWs.woff2") format("woff2"); font-weight: 300; font-display: swap; }
+@font-face { font-family: "Rany"; src: url("/assets/jVaVKl4jZvdOIkiVYKScXcks.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Rany"; src: url("/assets/j3LDZdy3koL3se4cYwpdmC9xL7I.woff2") format("woff2"); font-weight: 500; font-display: swap; }
+@font-face { font-family: "Rany"; src: url("/assets/BkYYBnT4TabJbUEeLaIKgEWKAOo.woff2") format("woff2"); font-weight: 700; font-display: swap; }
 
 :root {
   --cream: #fffaed; --navy: #19223f; --navy-2: #303a69; --blue: #0027ba; --peach: #fdb09e;
